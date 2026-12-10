@@ -1,0 +1,26 @@
+# Vanisight UI theme. Streamlit reads this script-level config however the app is launched:
+#   streamlit run code/ui/app.py
+[theme]
+base = "light"
+primaryColor = "#141414"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f4f7"
+textColor = "#0a0a0a"
+linkColor = "#1f56d1"
+borderColor = "#e6e6e6"
+showWidgetBorder = true
+baseRadius = "6px"
+baseFontSize = 14
+font = "Geist:https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&display=swap"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&display=swap"
+codeFont = "Geist"
+
+[theme.sidebar]
+backgroundColor = "#f2f4f7"
+secondaryBackgroundColor = "#ffffff"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

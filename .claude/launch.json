@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vanisight-ui",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d C:\\Users\\aldre\\OneDrive\\Documents\\Vanisight\\hackerrank-orchestrate-october26 && C:\\Users\\aldre\\AppData\\Local\\hermes\\bin\\uv.exe run --python C:\\Users\\aldre\\AppData\\Local\\Programs\\Python\\Python311\\python.exe --with streamlit streamlit run code\\ui\\app.py --server.port 8501 --server.headless true"],
+      "port": 8501
+    }
+  ]
+}

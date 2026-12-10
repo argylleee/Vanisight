@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.vanisight_cache/
+.env
+.env.*
+
+# nested repo history kept locally, not pushed
+hackerrank-orchestrate-october26/.git-upstream/
+
+# run outputs and scratch
+hackerrank-orchestrate-october26/agent-trace.zip
+hackerrank-orchestrate-october26/log.txt
+hackerrank-orchestrate-october26/output.csv
+hackerrank-orchestrate-october26/sample_out_test.csv
+hackerrank-orchestrate-october26/scratch/
